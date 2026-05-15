@@ -1,0 +1,6 @@
+@echo off
+echo Upgrading and installing requirements (this fixes the 404 error)...
+pip install --upgrade crewai litellm langchain-google-genai
+pip install -r requirements.txt
+echo Starting Streamlit app...
+streamlit run app.py
